@@ -1,8 +1,15 @@
 /*
+ * Show Control Chars Plugin Styles
+ * Styling for control character visualization
+ */
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
-
-If your plugin does not need CSS, delete this file.
-
-*/
+.cm-control-char {
+  color: #ff5555;
+  background-color: #222;
+  border-radius: 3px;
+  padding: 0 2px;
+  font-family: monospace;
+  font-size: 1.0em;
+  vertical-align: middle;
+  opacity: 1;
+}
